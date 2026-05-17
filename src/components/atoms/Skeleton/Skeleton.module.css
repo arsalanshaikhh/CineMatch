@@ -1,0 +1,15 @@
+.skeleton {
+  display: block;
+  background: var(--gradient-shimmer);
+  background-size: 200% 100%;
+  flex-shrink: 0;
+}
+
+.animate {
+  animation: shimmer 1.8s var(--ease-in-out) infinite;
+}
+
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}

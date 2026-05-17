@@ -1,0 +1,120 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  background: var(--color-canvas-base);
+  overflow: hidden;
+  position: relative;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(var(--space-4) + var(--safe-top)) var(--space-6) var(--space-3);
+  flex-shrink: 0;
+}
+
+.logoMark {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
+  color: var(--color-text-primary);
+  letter-spacing: var(--tracking-tight);
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.iconBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  background: var(--color-canvas-elevated);
+  border: 1px solid var(--color-border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--duration-fast);
+  color: var(--color-text-secondary);
+}
+
+.iconBtn:hover {
+  background: var(--color-canvas-float);
+  color: var(--color-text-primary);
+}
+
+.stackWrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--space-4);
+  overflow: hidden;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-6);
+  padding: var(--space-4) var(--space-6);
+  padding-bottom: calc(var(--space-6) + var(--safe-bottom));
+  flex-shrink: 0;
+}
+
+.actionBtn {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--radius-full);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--duration-normal) var(--ease-out-back);
+}
+
+.actionBtn:active {
+  transform: scale(0.92);
+}
+
+.passBtn {
+  background: var(--color-canvas-elevated);
+  border: 2px solid var(--color-border-default);
+  color: var(--color-text-secondary);
+}
+
+.passBtn:hover {
+  border-color: var(--color-error);
+  color: var(--color-error);
+  background: var(--color-error-subtle);
+}
+
+.likeBtn {
+  width: 72px;
+  height: 72px;
+  background: var(--gradient-brand);
+  box-shadow: var(--shadow-brand);
+  color: white;
+}
+
+.likeBtn:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 40px var(--color-brand-glow);
+}
+
+.superBtn {
+  background: var(--color-canvas-elevated);
+  border: 2px solid var(--color-border-default);
+  color: var(--color-accent-base);
+}
+
+.superBtn:hover {
+  border-color: var(--color-accent-base);
+  background: var(--color-accent-muted);
+}
